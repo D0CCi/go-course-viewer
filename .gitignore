@@ -1,0 +1,33 @@
+# Игнорировать папки с курсами
+*SW.BAND*
+**/*SW.BAND*
+[SW.BAND]*
+**/[SW.BAND]*
+
+# Скомпилированные бинарники
+*.exe
+server
+server.exe
+
+# Временные файлы
+*.tmp
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Другие файлы курсов
+*.docx
+*.url
+*.mp4
+*.zip
+README_NAVIGATION.md
+
